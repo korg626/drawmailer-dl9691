@@ -1,4 +1,4 @@
-# Greetings from [enter the place in your photo]
+# Greetings from Dinara
 
 Drawn by Dora (dl9691) for the ISTE-454 DrawMailer bonus, December 2026.
 
